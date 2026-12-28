@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-labelledby="name description">
+  <title id="name">Roman Hrabkov · Hamburg</title>
+  <desc id="description">A ferry crosses the Elbe at sunset, between the harbour cranes and the Elbphilharmonie.</desc>
+  <defs>
+    <style>
+      #compact { display: none; }
+      @media (max-width: 510px) {
+        #wide { display: none; }
+        #compact { display: inline; }
+      }
+    </style>
+    <clipPath id="frame"><rect width="1200" height="290" rx="19"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#181c42"/><stop offset=".34" stop-color="#554785"/>
+      <stop offset=".69" stop-color="#dd7393"/><stop offset=".8" stop-color="#ffab80"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#89598e"/><stop offset=".45" stop-color="#413968"/><stop offset="1" stop-color="#1b2449"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#101825"/><stop offset=".32" stop-color="#101828" stop-opacity=".99"/>
+      <stop offset=".46" stop-color="#111932" stop-opacity=".86"/><stop offset=".66" stop-color="#121739" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".8" y2="1">
+      <stop stop-color="#ffbc96"/><stop offset=".36" stop-color="#dc91af"/>
+      <stop offset=".64" stop-color="#826ab0"/><stop offset="1" stop-color="#3d4177"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff5c3"/><stop offset="1" stop-color="#ffac78"/>
+    </linearGradient>
+    <pattern id="grid" width="9" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8V0H9" fill="none" stroke="#26264f" stroke-width="2"/>
+      <path d="M3 2h3" stroke="#ffecd3" stroke-opacity=".44"/>
+    </pattern>
+    <pattern id="brick" width="11" height="9" patternUnits="userSpaceOnUse">
+      <path d="M4 3v4" stroke="#c77d9a" stroke-width="2"/>
+    </pattern>
+    <path id="hall" d="M905 163V75Q937 133 996 98Q1046 62 1071 44V163Z"/>
+    <g id="crane" fill="#192044" stroke="#192044" stroke-linejoin="round">
+      <path d="M0 0l17-58h12L46 0h-7L24-37h-4L7 0zM3-49v-7h38v7zM11-58v-11h20v11z"/>
+      <path d="M21-67L-33-116l3-3 58 51zM-36-116l-3-7 11 2 3 6z"/>
+      <path d="M-34-119L41-88 27-66M17-68l23-21-6 28M-34-117v45M-31-117v45" fill="none" stroke-width="1.7"/>
+      <path d="M-36-73h6l-3 6zM34-89h11v18H34zM-33-67v5"/>
+      <path d="M13-66h6v4h-6z" fill="#ffc48b" stroke="none"/>
+      <circle cx="-34" cy="-121" r="2" fill="#ffc387" stroke="none"/>
+    </g>
+    <path id="star" d="M0-5L1-1 5 0 1 1 0 5-1 1-5 0-1-1Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v232H0z"/>
+    <g fill="#f3d9fc">
+      <use xlink:href="#star" x="669" y="46"/><use xlink:href="#star" x="934" y="26"/>
+      <use xlink:href="#star" x="1147" y="55"/>
+      <circle cx="612" cy="69" r="1.5"/><circle cx="776" cy="27" r="1.8"/>
+      <circle cx="965" cy="69" r="1.4"/><circle cx="1035" cy="38" r="1.4"/>
+      <circle cx="857" cy="50" r="1.5"/><circle cx="727" cy="79" r="1.5"/>
+      <circle cx="1096" cy="19" r="1.6"/><circle cx="1164" cy="88" r="1.4"/>
+    </g>
+    <circle cx="813" cy="152" r="73" fill="#ffa071" opacity=".12"/>
+    <circle cx="813" cy="152" r="58" fill="url(#sun)"/>
+    <path d="M975 78h-91l14-4h39l9 2h29zM740 126h52l-12-3h-27zM761 160h-80l20-4h41zM825 146h86l-22-5h-31l-11 3zM1063 114h136l-13-5h-39l-23-4h-30z" fill="#ffc4b2" opacity=".6"/>
+    <path d="M718 110q5-2 9 2 4-6 11-5M743 95q4-1 7 2 3-5 8-4M882 57q4-1 8 3 2-6 9-6" fill="none" stroke="#252340" stroke-width="2"/>
+    <!-- Church spires and the far bank -->
+    <path fill="#60406b" d="M545 219v-63h46v25h30v-18h55v32h25v-12h25v9h9v-17h11v-32l3-4 3-25 3 25 3 4v38h9v-12h12v18h15v-7h16v6h35v-8h18v-6h13v-23h4l3-34 4 34h4v23h16v-10h230v-42h26v12h37v88z"/>
+    <path fill="#332b57" d="M495 222v-40h28v-33h32v39h14v-14h28v12h71v-11h12v24h19l14-12 14 12 16-11 17 11h29v-5h17v8h42v-11h29v6h11v-14h77v13h117v-30h12v-9h12v-29h-2v-5l4-7v-14l3-4 3-30 3 30 3 4v14l4 7v5h-2v29h9v17l11-8 12 8v-24h15v10h15v63z"/>
+    <path fill="#162043" d="M492 227v-24h74v-16h38v19h61v-8h34v11h65v-4h35v8h66v-8h29v-9h149v-6h65v-18h22v-45h6l4-15 4 15h6v45h10v7h20v-13h20v61z"/>
+    <use xlink:href="#crane" transform="translate(636 218) scale(1.09)"/>
+    <use xlink:href="#crane" transform="translate(720 217) scale(.71)"/>
+    <!-- Elbphilharmonie -->
+    <use xlink:href="#hall" fill="url(#glass)"/>
+    <use xlink:href="#hall" fill="url(#grid)"/>
+    <path d="M1071 44q6 50 21 55v64h-21z" fill="#292a53"/>
+    <path d="M905 75Q937 133 996 98Q1046 62 1071 44q6 50 21 55" stroke="#ffe0bd" stroke-width="3" fill="none"/>
+    <path d="M905 161h187v55H905z" fill="#3c2954"/>
+    <path d="M905 170h166v46H905z" fill="url(#brick)"/>
+    <path d="M1071 163h21v53h-21z" fill="#151a38"/>
+    <path d="M904 165h167" stroke="#ffc28b" stroke-width="6"/>
+    <path d="M1071 165h22" stroke="#ec8a71" stroke-width="4"/>
+    <path d="M907 156h160m-142 32h21m89-9h9m-64 19h8m-31-19h10m73 19h16" stroke="#ffe3a2" stroke-width="2"/>
+    <path d="M0 213h1183l17-8v22H0z" fill="#121936"/>
+    <path d="M723 212h22m10 0h8m70 0h16m19 0h6m29 0h190m14-10h7m21-5h6m36 7h19" stroke="#f8a276" stroke-width="2"/>
+    <!-- Elbe -->
+    <path fill="url(#water)" d="M0 222h1200v68H0z"/>
+    <path d="M783 224h81l-17 4h-57l17 5h35l-25 8h-33l26 7h24l-11 13-21 7 16 15 38 7h-93l42-22 8-12-34-16 21-4z" fill="#e78188" opacity=".55"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M681 228h75m104 6h44m47 2h77m50 6h66m-268 19h71m-234-15h38m60 29h32m242-6h62M623 267h110m338 10h34m21-43h62" stroke="#ba88b9" stroke-width="2"/>
+      <path d="M765 225h84m-63 7h37m-9 5h21m-61 8h31m9 6h33m-49 8h25m-41 10h17m13 13h18m102-54h77m27 0h26m-98 5h21m23 8h36m-42 9h15" stroke="#ffb881" stroke-width="3"/>
+      <path d="M612 239h117m-16 18h63m82-7h43m-20 21h130m81-43h75m-88 26h71m-148 12h51m-349 17h60" stroke="#202243" stroke-width="4"/>
+    </g>
+    <g transform="translate(900 228)">
+      <path d="M-10 6h148l-2 5-20 10H8L-5 15zM12 6v-11h17l8-10h47l6 10h20l5 11zM57-15v-15h3v15zM52-23h14v2H52z" fill="#0f182f"/>
+      <path d="M6 12h119l-9 4H12z" fill="#e3685f"/>
+      <path d="M19 1h87m-66-11h44" fill="none" stroke="#ffcd88" stroke-width="5" stroke-dasharray="8 3"/>
+      <circle cx="59" cy="-30" r="2" fill="#fff3c9"/>
+      <path d="M-43 21h157m-121 5h71m10 4h39" stroke="#1b1e3d" stroke-width="3"/>
+    </g>
+    <path d="M0 0h1200v290H0z" fill="url(#shade)"/>
+    <!-- Profile masthead -->
+    <g id="wide" transform="translate(0 29)" font-family="DejaVu Sans, Arial, sans-serif">
+      <path d="M57 55l11 10-11 10m19 0h18" stroke="#82e6d6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+      <text x="114" y="73" fill="#c6bbf2" font-size="21" font-family="DejaVu Sans Mono,monospace" letter-spacing="3.5">HAMBURG, DE</text>
+      <text x="51" y="164" fill="#ffffff" font-size="61.5" font-weight="700" letter-spacing="-2.7">Roman Hrabkov</text>
+    </g>
+    <g id="compact" font-family="DejaVu Sans, Arial, sans-serif" font-size="97" font-weight="700" letter-spacing="-4" fill="white">
+      <text x="52" y="125">Roman</text>
+      <text x="52" y="239">Hrabkov</text>
+      <path d="M476 72l22 21-22 21m38 0h36" stroke="#82e6d6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+    </g>
+  </g>
+</svg>
