@@ -1,6 +1,6 @@
 ![Roman Hrabkov in Hamburg, Germany](assets/hamburg-skyline.svg)
 
-I'm based in **Hamburg** and open to new opportunities with English-speaking teams. [Connect on LinkedIn ↗](https://www.linkedin.com/in/romanfloppowski/)
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/romanfloppowski/)
 
 ## [Object tracking in drone footage](https://github.com/romanbelowski/diploma-mvp)
 
